@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-05T02:54:07+00:00",
+ "updated": "2026-12-05T11:53:49+00:00",
  "news": [
+  {
+   "title": "CTC Storytime",
+   "link": "https://bccls.libcal.com/event/18133614",
+   "date": "2027-01-05T00:00:00+00:00",
+   "summary": "Date: Tuesday, January 5, 2027 Time: 10:00am - 11:30am Location: Fair Lawn - Outside",
+   "source": "Maurice M. Pine Library (Fair Lawn) events - RSS",
+   "category": "Clubs"
+  },
+  {
+   "title": "60s Music Bingo",
+   "link": "https://bccls.libcal.com/event/18044674",
+   "date": "2027-01-05T00:00:00+00:00",
+   "summary": "Date: Tuesday, January 5, 2027 Time: 6:00pm - 7:00pm Presenter: Liz Location: Fair Lawn - Level B Room BCCLS Libraries: Fair Lawn's Maurice M. Pine Library Do you like trivia, BINGO, and 60s music? Put your hands together for Music Bingo! We'll be listening to them songs from…",
+   "source": "Maurice M. Pine Library (Fair Lawn) events - RSS",
+   "category": "Clubs"
+  },
   {
    "title": "Winter Reading Challenge Begins!",
    "link": "https://bccls.libcal.com/event/18127164",
@@ -186,28 +202,28 @@
    "category": "Clubs"
   },
   {
-   "title": "Northeast New Jersey Legal Services",
-   "link": "https://bccls.libcal.com/event/18109787",
-   "date": "2026-12-17T00:00:00+00:00",
-   "summary": "Date: Thursday, December 17, 2026 Time: 2:00pm - 4:00pm Location: Fair Lawn - Board Room BCCLS Libraries: Fair Lawn's Maurice M. Pine Library Since 1967, NNJLS has been providing Free civil (non-criminal) legal help to no- and low-income individuals in Bergen, Hudson, and…",
-   "source": "Maurice M. Pine Library (Fair Lawn) events - RSS",
-   "category": "Clubs"
-  },
-  {
-   "title": "Readers Rock (Gr 3 & 4)",
-   "link": "https://bccls.libcal.com/event/17399948",
-   "date": "2026-12-17T00:00:00+00:00",
-   "summary": "Date: Thursday, December 17, 2026 Time: 4:00pm - 4:45pm Location: Fair Lawn - Meeting Room BCCLS Libraries: Fair Lawn's Maurice M. Pine Library Readers Rock; Grades 3-4 4:00-5:00pm Registration required (see website). Fair Lawn residents only. All kids read the same book before…",
-   "source": "Maurice M. Pine Library (Fair Lawn) events - RSS",
-   "category": "Clubs"
-  },
-  {
    "title": "Bergen250 Presents: Bergen County Revolutionary War Roundtable: Pillage, Plunder, and Arson in 1780 in Bergen County: Material Culture of the Inhabitants",
    "link": "https://bergencountynj.gov/events/bergen250-presents-bergen-county-revolutionary-war-roundtable-pillage-plunder-and-arson-in-1780-in-bergen-county-material-culture-of-the-inhabitants/",
    "date": "2026-12-09T19:00:00-05:00",
    "summary": "Location: First Floor Multipurpose Room, One Bergen County Plaza, Hackensack, NJ Time: 7:00pm Description: On March 23 and again on April 16 of 1780 British and Hessian forces invaded Bergen County. They wrecked damage, stole valuable goods, and burned and destroyed several…",
    "source": "Bergen County events (county government)",
    "category": "Nearby"
+  },
+  {
+   "title": "Fair Lawn battle invasives, aids pollinators with native plants rule - Bergen Record",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1STEVtS3lhRUU5LURUTHYwZjF3N2JPYk1vZkxKc19GeldNZTJQZTVyQ2ExVUd4dEVlanppT2F4SHg0WDRDQmJhV3hFWTVVQVB2MTMtOUpDck91MUQ3ZWxUalVn?oc=5",
+   "date": "2026-12-05T06:28:17+00:00",
+   "summary": "Fair Lawn battle invasives, aids pollinators with native plants rule Bergen Record",
+   "source": "Google News: NorthJersey.com / Bergen Record Fair Lawn (site filter)",
+   "category": "Local news"
+  },
+  {
+   "title": "Ridgewood vs Fair Lawn - Boys Varsity Wrestling 12/16/2026 | Watch Live & On Demand - NFHS Network",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU5tQldOR0VTSm81X2dHVWZRTkx3YlBMR0xPbUJOVk9LdkZ2ZGdCaWlqaGdzNlpLUElEa2c2X0dZZjN3Rk8xYU9Sd2VQOWcxN1ZkQXUxS0RoUWs2N1UzWGRJZXlyQWc0eFZ6N1dfR0NqUlkxaVl1TlJ3R0hOS0c5SlR2ZmJ5N3V1UFpF?oc=5",
+   "date": "2026-12-05T03:50:14+00:00",
+   "summary": "Ridgewood vs Fair Lawn - Boys Varsity Wrestling 12/16/2026 | Watch Live & On Demand NFHS Network",
+   "source": "Google News: Fair Lawn past 7 days",
+   "category": "Local news"
   },
   {
    "title": "Elaine Harrison Goldfarb Obituary (2026) - East Providence, RI - Louis Suburban Chapel - Fair Lawn - Legacy obituary",
@@ -219,18 +235,10 @@
   },
   {
    "title": "Fair Lawn Honors Wendy Dabney For Decades Of Environmental Advocacy - Patch",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQYkZod2FWMFQ2X0Ficm5iWkNjTlZJRnhvVXVWdXdSaVloTzdybTNpU3JuV2pEUjdRU29GSVhJcEwzbUxxQXhaRjJqWFM5aklvbmpsTWVYWFBDQThtLTIwLWJzN05tZGZRbGVRQ3dfdndrZ0Utdk1ZWHU1Nmo5ZGFQaWMteTdSbUV6YnBSM29fUndpUV9xa25jek5BbDNkYUJBRnRFWGxqM3h3b3V0SmIzak9uRnduRXcwQjFRdDVNZmttSGVhUzdLNk13S1g2bW1zeTNYV05sd1JGWEQ1WmdWQjM0YkZkYlZ1elA4Rm1wODZ3VWRoeFEtcFU5MjMyYldPQ0dXaHd4TGhOa2lTeERfek5uSzdNZ1RFalRHTmhnQVpfS2VLejBlUVlEQkIyUDc4dHdKN0psRzVqeTh6bnlmTlR0bWxvRHJ10gHKAUFVX3lxTE1TX2ZGZEVDVFJ3MU9mN1FCWjdwQnYzeFlRYlBxRHRZUFEzZGRVckVnMWp5TjNXN2ZwM1pfVVZyQ0h3anVYbHhxUkFzb2ZzUEVBRXdyeVJkX2Nrd0xBZzRsZWQ5clBKb0xvWnZyTFEzQ0RUb29md1VsRzZNV2t0T21zWlFpcl9ZZV9mdnl6MVBiajRsUUZTRm5pNklVNzZWWEFOMWdYUFBhbnRzc1p3Zk1lRmxyR0JLSTVfR2JkY0JjTnJJU0FhUHM3TXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQXdVRmkzZ3A5WWNhZURzdVIxUXhVTzliSEpBSFRiUGxzV2pEZmFPaEdoVFpBVFJISVk3Smx0ZkZKSUU5UDBTRVFxQ0xzZ2hueDVMT3g4MHRhT0JxcVR0dGVnUml3ZFlPNEI4WGszMXBUZzFsRXZObjFMWF9qdDJRX3p2dldrTGFNaWNpV0dTOV8zZGVGRTlJM3V3R1E2eVVBR3ItdGRGN2hzZnZFOFRB0gHKAUFVX3lxTE1TX2ZGZEVDVFJ3MU9mN1FCWjdwQnYzeFlRYlBxRHRZUFEzZGRVckVnMWp5TjNXN2ZwM1pfVVZyQ0h3anVYbHhxUkFzb2ZzUEVBRXdyeVJkX2Nrd0xBZzRsZWQ5clBKb0xvWnZyTFEzQ0RUb29md1VsRzZNV2t0T21zWlFpcl9ZZV9mdnl6MVBiajRsUUZTRm5pNklVNzZWWEFOMWdYUFBhbnRzc1p3Zk1lRmxyR0JLSTVfR2JkY0JjTnJJU0FhUHM3TXc?oc=5",
    "date": "2026-12-04T18:59:50+00:00",
    "summary": "Fair Lawn Honors Wendy Dabney For Decades Of Environmental Advocacy Patch",
    "source": "Google News: \"Fair Lawn\" NJ",
-   "category": "Local news"
-  },
-  {
-   "title": "Fair Lawn Girls Varsity Basketball @ Paramus - MaxPreps",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2N3VzFjSkhrejNBRmt4U3BiYUM4OVVTeVdMRjB0YXQ1MTFUSURJSnM0bFFnQXg4ekxIbnI3RUs0Vk5UNkFzSnpIcDA5TWQwbTlqdnl1R2M4NG52NDhtQ0VSdEpqREVBbXJYbzlOYXpqdnoxVVlySm9VMDhxdHMwaHNwMnIyOGplWVZ6bS10Yzd1YjBsektEN094ZXBCRm5yWXVINUx3Z0tzeUNqZW5ZV0FocThFbU5BbjV3RXhn?oc=5",
-   "date": "2026-12-04T18:09:37+00:00",
-   "summary": "Fair Lawn Girls Varsity Basketball @ Paramus MaxPreps",
-   "source": "Google News: Fair Lawn past 7 days",
    "category": "Local news"
   },
   {
@@ -254,7 +262,7 @@
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdDNLbER4eG5xT2hoQnRKYVU5YVNxdUJRWm1ZcU0xbXgtd1B5VUZSdzVtRlBvbnBDQVo3ZU9lODl6bk1UMFdwcmMyd0V2ZFRCSUdnOTNvWk9YNW5JVUFDNkZobERIT1h5SUZ4SmNpRVBfNWhCOFdDWkN5bnNxSU5BV0JONG1GcTE4dVdaQmVfOVNPQ0MwbjRlX1NMTlg5WVd3SWRNQmlUSlh5ekNZNThpU2ZjcDQwRXV3SzdmY1p0WGpRdW5wYTI5TG9pMEN1c0ZLbkIxcmVRX1VfanpKUkh4a3E4WHlqYVZqQkd2Nm9uZXJ5X3ZRaFd1Y1dyYXZjdDRaLU5pNWc2Yw?oc=5",
    "date": "2026-12-04T16:13:40+00:00",
    "summary": "Fugitive Caught By Fair Lawn Officer After Refusing To Leave Local Gas Station: Police TAPinto",
-   "source": "Google News: Fair Lawn past 7 days",
+   "source": "Google News: \"Fair Lawn\" NJ",
    "category": "Local news"
   },
   {
@@ -354,14 +362,6 @@
    "category": "Local news"
   },
   {
-   "title": "Fair Lawn Council Meeting - TAPinto",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlByZno2RUJqcmJOTVliZ1RFRUNvUmhPQmc2WmR1eExYaTlrTjU3VTl5dzQwQUg0S2VlVVJZVUdKdUtyeUNaZGFXZHFnMVByejY5TG5oR211SDZEZlgwNzNpaEpPbUVoV0VSM3lMUzdNRjVITUtENzlqTkdrazg5U1JydGJYcGFiUmNieVI4XzlPSTg?oc=5",
-   "date": "2026-12-02T00:14:15+00:00",
-   "summary": "Fair Lawn Council Meeting TAPinto",
-   "source": "Google News: TAPinto Fair Lawn/Glen Rock (site filter)",
-   "category": "Local news"
-  },
-  {
    "title": "Healthcare Network Expanding Fair Lawn Medical Hub By 10,000 Square Feet - DailyVoice.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWprZTlHcnRjXzl3ekcxLTVucUdZVWJYeWUwSVF5UmlqYjNlRVAzd2dYcHZ4UFRuV20tZWRVTENpR1hteHVvdDdPSHFCSk0wazZZbHpzSWxvYnFnbnhXNllMd3VjQ2tLNm9GQWNGbnRxREx4MnpwenRLOVNQdWp5UTcybDNfX1hSWEJKNw?oc=5",
    "date": "2026-12-02T00:05:07+00:00",
@@ -399,14 +399,6 @@
    "date": "2026-12-01T16:05:59+00:00",
    "summary": "Fair Lawn School Superintendent To Leave For Long Island School District TAPinto",
    "source": "Google News: \"Fair Lawn\" NJ",
-   "category": "Local news"
-  },
-  {
-   "title": "Fair Lawn Fire Prevention Bureau - DailyVoice.com",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ReVZUODR1R2ZrejYyaFRMNG90ZzYzZ0JHNVFkRTdVSWE5Mjh6MWJ1SFdESHF4Ulo1YjBQcTRaVW5odUdTdHYwX0FnWnNxWkh5VkVTOG5yUlladnozNDlYZ2hwWEdIa1pnT29xYWlTMXZtV00?oc=5",
-   "date": "2026-12-01T00:05:47+00:00",
-   "summary": "Fair Lawn Fire Prevention Bureau DailyVoice.com",
-   "source": "Google News: Daily Voice Fair Lawn (site filter)",
    "category": "Local news"
   },
   {
@@ -458,14 +450,6 @@
    "category": "Local news"
   },
   {
-   "title": "Morris Hills Girls Varsity Lacrosse @ Fair Lawn - MaxPreps",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEJHRW5xbWw3RkVGVVZNSFRIbjJVMW9JSW5sYUI4TnRUNFNsT0FSY1pYTjE4ODYzc2FfZUJNUHQ2S0g1Z0l1V3FQMzFQX3ZGdnN2NkNpblRiRWdYN2NTeDZwTDNIMjNrWVl1elVwVEhzaW5Xa1plU29uc3V4WHB3TlRPLUR3V2p5WVpBcFhDeHlMbW1Xcmd2Q0V6eVI2SnUtbzc0eDg5azk2cl9CUk1kTTVSZDJsaXRvc01pbkFrQnIwalZ3UkhzUFNWOW4?oc=5",
-   "date": "2026-11-30T03:48:15+00:00",
-   "summary": "Morris Hills Girls Varsity Lacrosse @ Fair Lawn MaxPreps",
-   "source": "Google News: \"Fair Lawn\" NJ",
-   "category": "Local news"
-  },
-  {
    "title": "Eva Susan Bozoki Obituary (2026) - Fairview, NJ - Louis Suburban Chapel - Fair Lawn - Legacy obituary",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UVHRkYzZIMDh4ZDFQRko1TVJoWjMzQ0NLVjdqVEFmSFRZOExUcnpGT1BSWWUxaFppRXp6Mi1tSUhaLXpkdnJCamhDNzZlQlYzRVI0QmR4cGJyajA3UHhhNS1Ib1ZVYVN6YXp5TDNZT19VNGJ5bmxhVkRyYnRhdw?oc=5",
    "date": "2026-11-29T22:39:54+00:00",
@@ -490,14 +474,6 @@
    "category": "Local news"
   },
   {
-   "title": "Freehold Township Boys Varsity Soccer @ Fair Lawn - MaxPreps",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDBqOTBEU05HNHRTbFlyTGJiUk84YVUxaXhqVF9XUTJPbW52ZkpwU2ozVTJBX0c2U3BGdzk0bFdFWmY0OGlDaEh1WkVRTHdxRDlfYVpObjJQWmZUOTJwcEFHN2thaTMwSEhzU1JxV2pOVXVuWk9LUHdGamhBd0Q1WHo0WG1pdDJSRUF4bEFFVzhVcEhUR3Q5ckVjRzdMaHFyQkRjaWYwT00wLTN4NG9ITC1hT3d5ZHBFbWxtMA?oc=5",
-   "date": "2026-11-29T07:49:18+00:00",
-   "summary": "Freehold Township Boys Varsity Soccer @ Fair Lawn MaxPreps",
-   "source": "Google News: \"Fair Lawn\" NJ",
-   "category": "Local news"
-  },
-  {
    "title": "Fair Lawn Holiday Art Pop-Up Market - TAPinto",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlzTndrMnBWbHdTeUw4Mmd5VlctRkx5U0ZxY3ItcFFfQWJfT1hySS14cEhaQ0dPMjVZSEVaNnJ6d1E4QnoxOGVoVzRzdXc5TW1IbEZOMkN6RHRMUUNUWnlMVmtveEJIVjB6WTZfdG11bWdSWUpCZVZRbU5pMmhEdU5pYS1ZbXlYWUVLLTB1aVpLSmtjc3RfV2ZzSFE?oc=5",
    "date": "2026-11-29T03:29:06+00:00",
@@ -511,14 +487,6 @@
    "date": "2026-11-28T17:36:42+00:00",
    "summary": "Fair Lawn Honors Mighty Mites Football Team For Undefeated Season TAPinto",
    "source": "Google News: TAPinto Fair Lawn/Glen Rock (site filter)",
-   "category": "Local news"
-  },
-  {
-   "title": "Elsie E Tlatenchi Obituary | Vander Plaat Colonial Home | Fair Lawn, NJ - Tribute Archive",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvNXJrRjEyZGZ3RExORUNWY1Q3Wjd4dktvVmhvWlo4dlZneXd4UFdMc2JEaVM0MW9vM2R2VDkzMHlEMU1WVThEYkNOTlRvNUFVS0VOdWhRMTZsZmY1RTkwRGgxS2xfTG04bVBxRjM1M0l5dw?oc=5",
-   "date": "2026-11-28T08:00:00+00:00",
-   "summary": "Elsie E Tlatenchi Obituary | Vander Plaat Colonial Home | Fair Lawn, NJ Tribute Archive",
-   "source": "Google News: Fair Lawn past 7 days",
    "category": "Local news"
   },
   {
@@ -542,14 +510,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakNRQXJ3RDNmMHZnRDd2Z0o3Z3FPNm9hdHoyVDVlVVJRN1ZfTmdhRXdTQldENVBia1BMVUtZVERZS2ZsWk5wS0MySldOX1Qxb2VTbmVOOEd1T0FqRFF2WmlZbzVCNWs1azNleS1MR1JOVkEzNmtwLXEwU1MxMnZ5Q2V5MlFrLV9mYTVwN0VGQl9oN19WQ0l3c1NUVXFOUQ?oc=5",
    "date": "2026-11-25T23:16:00+00:00",
    "summary": "1 killed in crash outside car wash in Fair Lawn, New Jersey CBS News",
-   "source": "Google News: \"Fair Lawn\" NJ",
-   "category": "Local news"
-  },
-  {
-   "title": "One person killed, several injured in Fair Lawn crash - PIX11",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGM0R0w1V01ocWVLZU5mUndXMWF5NXJiZjhOWHRxcUltX3VNcTA2VFJiQTllaG5XQlRaVG5TcG1kTzFDM2tob1cxYkMwNmRrU3N1a3RVcGxrUGwtVEh1alBtVWVDM2VPQnJvVDRqd2MxRlpSazlyajdmUzVacDA3VEpkQ3FzRFpTbzl4WjlOWTFrd2hfM2VOeW84Vk5RSEnSAaQBQVVfeXFMTUVfbzFaU2tlazAxMFdxcXhzckEzVUg0WHdJUlIwNWsweUxleXF0ekQ5a2N6b2k4Q0R5aW0xTjVKQ19mSlM2VnBsMV9LbEVLUGUzZEU5VllGeS01eno3VXE5R0dtNEdQU0lkc3pDRDg4X2t6ZmZvVEZRWlhaSk5xOWJfZmdkMVI0eHFyY0RVWmZ5N29DSVhmLUV6OV9Qb1Z5NEpfRmw?oc=5",
-   "date": "2026-11-25T22:49:35+00:00",
-   "summary": "One person killed, several injured in Fair Lawn crash PIX11",
    "source": "Google News: \"Fair Lawn\" NJ",
    "category": "Local news"
   },
@@ -610,11 +570,27 @@
    "category": "Alerts"
   },
   {
+   "title": "Flatbed truck crashes into multiple vehicles in Fair Lawn, killing 1 and injuring several - ABC7 New York",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVVQSFR1YzVKRWlTQmdneG8tOVFzbmFoc09pc1dtamlPRnFlVmo1N2tVVlBFbjBEanR3SzJHb3R6RkhQSkIxN1N2TUZLZHJvUFBWemhOeThwTWhra0ZVdHROU1UyM0o4TjlpYnV3eXlZaUNIbmp5V1pvNllDLXdoOTlrRkpveldwb3pHNVVYU0VzbEJoSnFN0gGcAUFVX3lxTE1GWHItMFdObmtJM2hkNE9qQlZaOGtTMUpvN3BGNzNQWjUtbFJydV9LRGREenpYanFVdUxBR1FiM0dLVjBuR0daRW0tR0RXRklDR3h4QzhUMlk5bUtYb3A1U1hJdU15M0xmWHpFZlhnTVE1REI5Y2dBOUVNRWRzcXFiLThHQ0FaTG5ldElJMVg3SDFvZnVzczNTMmVvMA?oc=5",
+   "date": "2026-11-25T08:00:00+00:00",
+   "summary": "Flatbed truck crashes into multiple vehicles in Fair Lawn, killing 1 and injuring several ABC7 New York",
+   "source": "Google News: \"Fair Lawn\" NJ",
+   "category": "Local news"
+  },
+  {
    "title": "𝗨𝗣𝗗𝗔𝗧𝗘: One Killed, Several Injured When Flatbed Tractor-Trailer Crashes Into Fair Lawn Car Wash - TAPinto",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeU9TZWgybGZPWWVaWmF0a2FsNmdlcWtvWm16ZDRib2JUNlNfR1VKU1FiLVhMZFA2SzQ4S3VLWHRfcVozVWhqNW04QmM4Tm13MjdzOG5vM3hEU1BPaW9iZGZiWEpKS09rV2pndkIwV2ludEszM1dETUhwUUZfaUJoZndOTUs4S2dHVHlJa1lVNnNZb2JqTU5pWXZPWXpoUE1uY1ZjYXFSSDVKbm9CNE53bUxlT003c1ZzWkFOVkUwQUFZSDJaNW1EWE0tUGlodzhlR2JPMkxaaElzZ2t2c1dBbEVjUzBMSTRzUFBDdzdKWHhNRUVwendHNjd1b01kSzVxOF9oMGhaVll5dw?oc=5",
    "date": "2026-11-25T08:00:00+00:00",
    "summary": "𝗨𝗣𝗗𝗔𝗧𝗘: One Killed, Several Injured When Flatbed Tractor-Trailer Crashes Into Fair Lawn Car Wash TAPinto",
    "source": "Google News: TAPinto Fair Lawn/Glen Rock (site filter)",
+   "category": "Local news"
+  },
+  {
+   "title": "At least one fatality reported in Fair Lawn multi-vehicle accident - Bergen Record",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHhPZmhLOFMyRDAzSzN4dW5yUDlxQ29DSTNGUHU0S3pkVzhidTVKMml2Tmd0WlFzNjNMTVdCUFBOMkoxTy1mZDQyY0kwYjNmczJldTRiSy1UTm0zbWw1RVlJbUk5MmF1aEd1SFRqOXNTSlBqSEcwVmIwN0s4U0pLcjB0eEdjdXRTcGRYRWozTmtzdEl1Z1ZKZGlWSGRaVUxYUExFRjdrdjI4bXMyRmhTVDRIb2lMdFRCQmJOV2xOdkdZTEluNGFDY2d4OXhPRWhjazFwYzYwbUZuWGR2dW9r?oc=5",
+   "date": "2026-11-25T08:00:00+00:00",
+   "summary": "At least one fatality reported in Fair Lawn multi-vehicle accident Bergen Record",
+   "source": "Google News: NorthJersey.com / Bergen Record Fair Lawn (site filter)",
    "category": "Local news"
   },
   {
@@ -776,6 +752,14 @@
    "summary": "Body Pulled From Passaic River, Fair Lawn Family Notified TAPinto",
    "source": "Google News: Fair Lawn events & community",
    "category": "Community"
+  },
+  {
+   "title": "Service Halted After Sedan Gets Stuck On RR Tracks In Fair Lawn - TAPinto",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUk9FVk1GeUVIUk1xZjA0M0p2X2wta3Z5bE9aamxadUdqakZpaTJzZzJYRjAtM1h3SW1wS1kwbnlFSmlHNUdLNXAxNTVxV1VFWktZbDZ5RVRzTkEyeUhpb1VvWU1zd3N5b2ZER0Y2QjZ2STJpamU0b2ExRXBFRkxqNUxIZVp3TDdld0VVOElNUFpSOExLeHRQV3hwMjhsQ2ROSDJmcTFpemNHd3R2R19IdFBZOGxqTGxBaDZSMkJJUkpSczlsMlNXcmhwZjA0enEtVmtIaTlORXZDaVFTWGxrVHZDU0hsM0NRNVE?oc=5",
+   "date": "2026-11-07T08:00:00+00:00",
+   "summary": "Service Halted After Sedan Gets Stuck On RR Tracks In Fair Lawn TAPinto",
+   "source": "Google News: TAPinto Fair Lawn/Glen Rock (site filter)",
+   "category": "Local news"
   },
   {
    "title": "Fair Lawn Man, 75, Dies In Apartment Balcony Plunge: Police - TAPinto",
